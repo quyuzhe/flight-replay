@@ -1,0 +1,124 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: #f3f5f7;
+}
+
+.container {
+    display: flex;
+    height: 100%;
+}
+
+#map {
+    flex: 1;
+    height: 100%;
+    background: #e8edf3;
+}
+
+.sidebar {
+    width: 360px;
+    padding: 14px;
+    box-sizing: border-box;
+    border-left: 1px solid #d9d9d9;
+    background: #ffffff;
+    overflow-y: auto;
+}
+
+.sidebar h2,
+.sidebar h3 {
+    margin: 8px 0 10px;
+}
+
+.sidebar label {
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
+    font-size: 13px;
+}
+
+.sidebar button,
+.sidebar select,
+.sidebar input {
+    width: 100%;
+    margin-bottom: 8px;
+    min-height: 34px;
+    box-sizing: border-box;
+    border: 1px solid #c9ced6;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+.sidebar button {
+    border: none;
+    background: #1677ff;
+    color: #fff;
+    cursor: pointer;
+}
+
+.sidebar button:hover {
+    background: #0958d9;
+}
+
+#status {
+    min-height: 48px;
+    padding: 10px;
+    background: #f6f8fa;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    color: #222;
+    line-height: 1.5;
+}
+
+.secondary-panel {
+    margin-top: 8px;
+    min-height: 48px;
+    padding: 10px;
+    background: #fafafa;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.progress-block {
+    margin-top: 4px;
+    margin-bottom: 10px;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+#progressBar {
+    margin-bottom: 0;
+}
+
+.aircraft-marker {
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    text-align: center;
+    color: #ff4d4f;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.35);
+    transform-origin: center center;
+}
+
+#info {
+    margin-top: 8px;
+}
+
+#info div {
+    margin-bottom: 6px;
+    font-size: 13px;
+    color: #333;
+    word-break: break-all;
+}

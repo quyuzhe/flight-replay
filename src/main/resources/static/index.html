@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>飞行回放</title>
+    <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="container">
+    <div id="map"></div>
+    <aside class="sidebar">
+        <h2>飞行回放</h2>
+
+        <label for="amapKey">高德 Key</label>
+        <input id="amapKey" type="text" placeholder="请输入高德 Web JS API Key">
+        <button id="loadMapBtn">加载地图</button>
+
+        <h3>串口采集</h3>
+        <button id="refreshPortsBtn">刷新串口</button>
+        <select id="portSelect"></select>
+        <input id="baudRate" type="number" value="115200" placeholder="波特率">
+        <input id="dataBits" type="number" value="8" placeholder="数据位">
+        <input id="stopBits" type="number" value="1" placeholder="停止位">
+        <input id="parity" type="number" value="0" placeholder="校验位 0/1/2">
+        <button id="openPortBtn">打开串口</button>
+        <button id="closePortBtn">关闭串口</button>
+
+        <h3>轨迹回放</h3>
+        <button id="refreshDatesBtn">刷新日期</button>
+        <select id="replayDate"></select>
+        <input id="replaySpeed" type="number" min="0.1" step="0.1" value="1.0" placeholder="回放倍速">
+        <button id="startReplayBtn">开始回放</button>
+        <button id="pauseReplayBtn">暂停回放</button>
+        <button id="resumeReplayBtn">继续回放</button>
+        <button id="stopReplayBtn">停止回放</button>
+        <div class="progress-block">
+            <div class="progress-label"><span>回放进度</span><span id="progressText">0%</span></div>
+            <input id="progressBar" type="range" min="0" max="100" value="0" disabled>
+        </div>
+
+        <h3>运行状态</h3>
+        <div id="status">未连接</div>
+        <div id="replayStatus" class="secondary-panel">状态：空闲</div>
+
+        <h3>飞行参数</h3>
+        <div id="info"></div>
+    </aside>
+</div>
+
+<script src="https://webapi.amap.com/loader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7/bundles/stomp.umd.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
